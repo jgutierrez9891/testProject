@@ -1,0 +1,14 @@
+{
+  "valid": {
+    "email": "joal9891@hotmail.com",
+    "password": "Campeon2026"
+  },
+  "invalid": {
+    "email": "noexiste@example.com",
+    "password": "wrong"
+  },
+  "valid_register": {
+    "name": "John testing",
+    "email": "test@example.com"
+  }
+}
